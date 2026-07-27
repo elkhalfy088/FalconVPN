@@ -1,0 +1,3 @@
+-keep class libv2ray.** { *; }
+-keep class com.falconvpn.app.** { *; }
+-dontwarn libv2ray.**

@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">FalconVPN</string>
+    <string name="notification_channel_name">حالة VPN</string>
+    <string name="notification_channel_description">إشعارات اتصال FalconVPN</string>
+</resources>
