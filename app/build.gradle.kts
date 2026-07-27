@@ -62,7 +62,7 @@ dependencies {
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3")
 
     // Xray/V2Ray core for Android
-    implementation("com.github.2dust:AndroidLibXrayLite:1.8.11")
+    implementation("com.github.2dust:AndroidLibXrayLite:v26.7.19")
 
     // QR code scanner
     implementation("com.google.zxing:core:3.5.2")
