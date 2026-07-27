@@ -4,15 +4,24 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
+    <!-- Shield shape -->
     <path
         android:fillColor="#FFFFFF"
-        android:pathData="M54,20 C54,20 75,35 75,54 C75,66 66,75 54,75 C42,75 33,66 33,54 C33,35 54,20 54,20 Z" />
+        android:pathData="M54,18 L75,30 L75,54 C75,67 65,76 54,80 C43,76 33,67 33,54 L33,30 Z" />
+    <!-- Inner shield -->
     <path
         android:fillColor="#2563EB"
-        android:pathData="M54,35 C54,35 65,44 65,54 C65,60 60,65 54,65 C48,65 43,60 43,54 C43,44 54,35 54,35 Z" />
-    <circle
+        android:pathData="M54,30 L66,39 L66,54 C66,62 61,68 54,71 C47,68 42,62 42,54 L42,39 Z" />
+    <!-- Lock body -->
+    <path
         android:fillColor="#FFFFFF"
-        android:cx="54"
-        android:cy="54"
-        android:r="6" />
+        android:pathData="M49,52 L49,48 A5,5 0 0,1 59,48 L59,52 L61,52 L61,62 L47,62 L47,52 Z" />
+    <!-- Lock shackle hole -->
+    <path
+        android:fillColor="#2563EB"
+        android:pathData="M52,52 L52,49 A2,2 0 0,1 56,49 L56,52 Z" />
+    <!-- Keyhole -->
+    <path
+        android:fillColor="#2563EB"
+        android:pathData="M52,55 A2,2 0 1,1 56,55 L55,60 L53,60 Z" />
 </vector>
